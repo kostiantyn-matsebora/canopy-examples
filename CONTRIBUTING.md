@@ -1,4 +1,4 @@
-# Contributing to claude-canopy-examples
+# Contributing to canopy-examples
 
 Thanks for contributing.
 
@@ -11,12 +11,12 @@ This repo contains example skills and usage patterns for Canopy. Good contributi
 - better onboarding and usage docs
 - migrations to align with the latest Canopy framework conventions
 
-Framework changes should usually go in `claude-canopy`, not here.
+Framework changes should usually go in `canopy`, not here.
 
 ## Getting Started
 
 1. Fork the repository.
-2. Clone: `git clone https://github.com/<your-fork>/claude-canopy-examples`
+2. Clone: `git clone https://github.com/<your-fork>/canopy-examples`
 3. Open the repo in Claude Code or VS Code with GitHub Copilot. The Canopy framework is vendored under `.agents/skills/` — no plugin install required. canopy-runtime self-activates on first agent load.
 4. Create a branch from `master`.
 5. Make focused changes.
@@ -45,9 +45,9 @@ Before opening a pull request, check:
 The framework skills live under `.agents/skills/canopy-runtime/`, `canopy/`, and `canopy-debug/`. To upgrade to a new release:
 
 ```bash
-gh skill install kostiantyn-matsebora/claude-canopy canopy-runtime --dir .agents/skills --pin vX.Y.Z
-gh skill install kostiantyn-matsebora/claude-canopy canopy         --dir .agents/skills --pin vX.Y.Z
-gh skill install kostiantyn-matsebora/claude-canopy canopy-debug   --dir .agents/skills --pin vX.Y.Z
+gh skill install kostiantyn-matsebora/canopy canopy-runtime --dir .agents/skills --pin vX.Y.Z
+gh skill install kostiantyn-matsebora/canopy canopy         --dir .agents/skills --pin vX.Y.Z
+gh skill install kostiantyn-matsebora/canopy canopy-debug   --dir .agents/skills --pin vX.Y.Z
 ```
 
 Then update `.canopy-version` and add a CHANGELOG entry. Requires GitHub CLI 2.91+.

@@ -1,18 +1,18 @@
-# CLAUDE.md — claude-canopy-examples
+# CLAUDE.md — canopy-examples
 
-This repository is a self-contained playground for [Canopy](https://github.com/kostiantyn-matsebora/claude-canopy) — a framework that turns Claude Code and GitHub Copilot skills into executable programs rather than prose instructions.
+This repository is a self-contained playground for [Canopy](https://github.com/kostiantyn-matsebora/canopy) — a framework that turns Claude Code and GitHub Copilot skills into executable programs rather than prose instructions.
 
 ## What this repo is
 
 - **Purpose:** Working examples to clone, run, and adapt. The Canopy framework itself is vendored alongside the examples — clone the repo and the skills work in both Claude Code and GitHub Copilot without any extra install step.
-- **Not a framework repo.** Framework changes belong in `claude-canopy`, not here.
+- **Not a framework repo.** Framework changes belong in `canopy`, not here.
 - **Cross-client install:** Both the framework skills (`canopy-runtime`, `canopy`, `canopy-debug`) and the example skills live under `.agents/skills/` — the cross-client skills root that both Claude Code and GitHub Copilot read.
 
 ## One-time setup
 
 ```bash
-git clone https://github.com/kostiantyn-matsebora/claude-canopy-examples
-cd claude-canopy-examples
+git clone https://github.com/kostiantyn-matsebora/canopy-examples
+cd canopy-examples
 ```
 
 That's it. Open the repo in Claude Code or VS Code with GitHub Copilot — the canopy-runtime marker block is committed to `CLAUDE.md` and `.github/copilot-instructions.md`, so the runtime auto-loads on first agent invocation.
@@ -33,9 +33,9 @@ To verify: open this repo and run `/canopy help` — you should see the canopy a
 The framework skills are vendored via [`gh skill install`](https://cli.github.com/manual/gh_skill_install) (requires GitHub CLI 2.91+). To upgrade to a new release:
 
 ```bash
-gh skill install kostiantyn-matsebora/claude-canopy canopy-runtime --dir .agents/skills --pin vX.Y.Z
-gh skill install kostiantyn-matsebora/claude-canopy canopy         --dir .agents/skills --pin vX.Y.Z
-gh skill install kostiantyn-matsebora/claude-canopy canopy-debug   --dir .agents/skills --pin vX.Y.Z
+gh skill install kostiantyn-matsebora/canopy canopy-runtime --dir .agents/skills --pin vX.Y.Z
+gh skill install kostiantyn-matsebora/canopy canopy         --dir .agents/skills --pin vX.Y.Z
+gh skill install kostiantyn-matsebora/canopy canopy-debug   --dir .agents/skills --pin vX.Y.Z
 ```
 
 Then bump `.canopy-version` to match and commit. The pinned tag is captured in each `SKILL.md`'s `metadata.version`.
@@ -58,7 +58,7 @@ Then bump `.canopy-version` to match and commit. The pinned tag is captured in e
 
 ## Canopy quick reference
 
-> Full reference: [github.com/kostiantyn-matsebora/claude-canopy](https://github.com/kostiantyn-matsebora/claude-canopy)
+> Full reference: [github.com/kostiantyn-matsebora/canopy](https://github.com/kostiantyn-matsebora/canopy)
 
 ### Skill anatomy (standard agentskills.io layout)
 

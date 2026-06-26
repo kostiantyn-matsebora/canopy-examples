@@ -1,11 +1,11 @@
-# claude-canopy-examples
+# canopy-examples
 
-[![Built with Canopy](https://img.shields.io/badge/built%20with-canopy-2da44e)](https://github.com/kostiantyn-matsebora/claude-canopy)
+[![Built with Canopy](https://img.shields.io/badge/built%20with-canopy-2da44e)](https://github.com/kostiantyn-matsebora/canopy)
 [![agentskills.io](https://img.shields.io/badge/agentskills.io-compatible-0969da)](https://agentskills.io)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-compatible-D97757?logo=anthropic&logoColor=white)](https://code.claude.com/docs/en/skills)
 [![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-compatible-000?logo=githubcopilot&logoColor=white)](https://code.visualstudio.com/docs/copilot/customization/agent-skills)
 
-> Self-contained playground for [Canopy](https://github.com/kostiantyn-matsebora/claude-canopy) — a framework that turns Claude Code and GitHub Copilot skills into executable programs. Clone the repo, open it in either client, and the framework + example skills are ready to use.
+> Self-contained playground for [Canopy](https://github.com/kostiantyn-matsebora/canopy) — a framework that turns Claude Code and GitHub Copilot skills into executable programs. Clone the repo, open it in either client, and the framework + example skills are ready to use.
 
 ## Prerequisites
 
@@ -17,8 +17,8 @@ That's all that is required to use the bundled skills. To upgrade Canopy to a ne
 ## Installation
 
 ```bash
-git clone https://github.com/kostiantyn-matsebora/claude-canopy-examples
-cd claude-canopy-examples
+git clone https://github.com/kostiantyn-matsebora/canopy-examples
+cd canopy-examples
 ```
 
 Open the repo in Claude Code or VS Code with GitHub Copilot — and you're done. The Canopy framework (`canopy-runtime`, `canopy`, `canopy-debug`) is vendored under `.agents/skills/`, the cross-client skills root that both Claude Code and GitHub Copilot read. Both clients pick it up via the marker block committed to `CLAUDE.md` and `.github/copilot-instructions.md`.
@@ -35,9 +35,9 @@ The framework skills become available as:
 > **Updating Canopy.** The framework is vendored, so upgrading is a `gh skill install --pin vX.Y.Z` followed by a commit:
 >
 > ```bash
-> gh skill install kostiantyn-matsebora/claude-canopy canopy-runtime --dir .agents/skills --pin vX.Y.Z
-> gh skill install kostiantyn-matsebora/claude-canopy canopy         --dir .agents/skills --pin vX.Y.Z
-> gh skill install kostiantyn-matsebora/claude-canopy canopy-debug   --dir .agents/skills --pin vX.Y.Z
+> gh skill install kostiantyn-matsebora/canopy canopy-runtime --dir .agents/skills --pin vX.Y.Z
+> gh skill install kostiantyn-matsebora/canopy canopy         --dir .agents/skills --pin vX.Y.Z
+> gh skill install kostiantyn-matsebora/canopy canopy-debug   --dir .agents/skills --pin vX.Y.Z
 > ```
 >
 > Then bump `.canopy-version` to match.
@@ -99,7 +99,7 @@ skill-name
 \`\`\`
 ```
 
-See the [Canopy framework documentation](https://github.com/kostiantyn-matsebora/claude-canopy) for the full skill anatomy reference. To author or modify skills with the framework's authoring agent, run `/canopy help` inside Claude Code or Copilot.
+See the [Canopy framework documentation](https://github.com/kostiantyn-matsebora/canopy) for the full skill anatomy reference. To author or modify skills with the framework's authoring agent, run `/canopy help` inside Claude Code or Copilot.
 
 ## Contributing
 

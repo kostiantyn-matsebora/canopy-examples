@@ -1,5 +1,5 @@
 ---
-compatibility: Requires the canopy-runtime skill (published at github.com/kostiantyn-matsebora/claude-canopy). Install with any agentskills.io-compatible tool — e.g. `gh skill install`, `git clone`, the repo's `install.sh`/`install.ps1`, or the Claude Code plugin marketplace. Supports Claude Code and GitHub Copilot.
+compatibility: Requires the canopy-runtime skill (published at github.com/kostiantyn-matsebora/canopy). Install with any agentskills.io-compatible tool — e.g. `gh skill install`, `git clone`, the repo's `install.sh`/`install.ps1`, or the Claude Code plugin marketplace. Supports Claude Code and GitHub Copilot.
 description: Trace any Canopy skill with live phase banners and per-node tree tracing. Respects the current mode — in plan mode no changes are applied; in edit mode the skill executes normally.
 license: MIT
 metadata:
@@ -9,7 +9,7 @@ metadata:
     github-path: skills/canopy-debug
     github-pinned: v0.22.0
     github-ref: refs/tags/v0.22.0
-    github-repo: https://github.com/kostiantyn-matsebora/claude-canopy
+    github-repo: https://github.com/kostiantyn-matsebora/canopy
     github-tree-sha: 8a108a7ce0ec8dfc1e5073517acb201c599f9bba
     version: 0.22.0
 name: canopy-debug

@@ -7,7 +7,7 @@ metadata:
     github-path: skills/canopy-runtime
     github-pinned: v0.22.0
     github-ref: refs/tags/v0.22.0
-    github-repo: https://github.com/kostiantyn-matsebora/claude-canopy
+    github-repo: https://github.com/kostiantyn-matsebora/canopy
     github-tree-sha: 4fa4295af2dbeec6d97d4e641a23dfb555cdebd4
     user-invocable: "false"
     version: 0.22.0
