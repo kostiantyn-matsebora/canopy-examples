@@ -1,7 +1,7 @@
 ---
 name: parallel-review
 description: Multi-aspect code review using PARALLEL fan-out — runs four independent review subagents concurrently (security / performance / style / correctness), each in its own context window, then merges findings into a unified severity-grouped report. Demonstrates the subagent dispatch model (per-op markers + bold call-sites) introduced in canopy v0.20.0.
-compatibility: Requires the canopy-runtime skill v0.20.0+ (subagent dispatch model — per-op markers + bold call-sites), published at github.com/kostiantyn-matsebora/claude-canopy. Install with any agentskills.io-compatible tool — e.g. `gh skill install`, `git clone`, the repo's `install.sh`/`install.ps1`, or the Claude Code plugin marketplace. Supports Claude Code and GitHub Copilot.
+compatibility: Requires the canopy-runtime skill v0.20.0+ (subagent dispatch model — per-op markers + bold call-sites), published at github.com/kostiantyn-matsebora/canopy. Install with any agentskills.io-compatible tool — e.g. `gh skill install`, `git clone`, the repo's `install.sh`/`install.ps1`, or the Claude Code plugin marketplace. Supports Claude Code and GitHub Copilot.
 metadata:
   argument-hint: "<file-or-directory>"
   canopy-features: [interaction, control-flow, parallel, subagent, verify]

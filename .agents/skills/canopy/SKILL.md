@@ -1,6 +1,6 @@
 ---
 allowed-tools: Read Write Edit Glob Grep Bash
-compatibility: Requires the canopy-runtime skill (published at github.com/kostiantyn-matsebora/claude-canopy). Install with any agentskills.io-compatible tool — e.g. `gh skill install`, `git clone`, the repo's `install.sh`/`install.ps1`, or the Claude Code plugin marketplace. Supports Claude Code and GitHub Copilot.
+compatibility: Requires the canopy-runtime skill (published at github.com/kostiantyn-matsebora/canopy). Install with any agentskills.io-compatible tool — e.g. `gh skill install`, `git clone`, the repo's `install.sh`/`install.ps1`, or the Claude Code plugin marketplace. Supports Claude Code and GitHub Copilot.
 description: Authors, validates, improves, scaffolds, and refactors Canopy skills using a structured control-flow notation (IF, ELSE_IF, ELSE, SWITCH, CASE, DEFAULT, FOR_EACH, BREAK, END, ASK, SHOW_PLAN, VERIFY_EXPECTED). Use when creating, modifying, debugging, or reviewing skills under `.claude/skills/` or `.github/skills/`, when the user mentions canopy, ops, control-flow notation, or skill scaffolding, or asks to convert a regular skill into a Canopy skill (and vice versa). Supports both Claude Code and GitHub Copilot.
 license: MIT
 metadata:
@@ -12,7 +12,7 @@ metadata:
     github-path: skills/canopy
     github-pinned: v0.22.0
     github-ref: refs/tags/v0.22.0
-    github-repo: https://github.com/kostiantyn-matsebora/claude-canopy
+    github-repo: https://github.com/kostiantyn-matsebora/canopy
     github-tree-sha: 65089fdd20e0c8b7528846e9b3d8b8322f316bbf
     version: 0.22.0
 name: canopy

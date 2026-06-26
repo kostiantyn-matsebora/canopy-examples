@@ -105,7 +105,7 @@ Sync to canopy v0.19.0. Adds a new example skill demonstrating the `PARALLEL` bl
 
 ### Notes
 
-- The `parallel-review` skill is the canonical example of the `PARALLEL` block primitive added in canopy v0.19.0. See the framework's [PRIMITIVES.md](https://github.com/kostiantyn-matsebora/claude-canopy/blob/master/docs/reference/PRIMITIVES.md) for the spec.
+- The `parallel-review` skill is the canonical example of the `PARALLEL` block primitive added in canopy v0.19.0. See the framework's [PRIMITIVES.md](https://github.com/kostiantyn-matsebora/canopy/blob/master/docs/reference/PRIMITIVES.md) for the spec.
 - Existing example skills (`add-changelog-entry`, `bump-version`, `generate-readme`, `review-file`, `scaffold-skill`) are unchanged — `PARALLEL` is opt-in; prose-driven subagent invocation continues to work.
 
 ## [0.5.1] - 2026-04-30
@@ -125,7 +125,7 @@ Sync to canopy v0.19.0. Adds a new example skill demonstrating the `PARALLEL` bl
   - **Was** — `.claude/skills/<skill>/` (Claude-only) plus duplicated copies under `.github/skills/<skill>/` (Copilot).
   - **Now** — single `.agents/skills/<skill>/` location resolved by both clients. First-match-wins resolution falls back to `.claude/skills/` and `.github/skills/`, so the layout stays compatible with consumers on older runtimes.
 - **Vendored the Canopy framework** at `.agents/skills/canopy-runtime/`, `canopy/`, `canopy-debug/` (pinned to v0.18.1 via `gh skill install --dir .agents/skills --pin v0.18.1`).
-  - **Why** — `git clone` is now sufficient to use the repo. No `/plugin install canopy@claude-canopy` step.
+  - **Why** — `git clone` is now sufficient to use the repo. No `/plugin install canopy@canopy` step.
   - **Updating** — re-run `gh skill install --pin vX.Y.Z` for each framework skill, then bump `.canopy-version`.
 - **Migrated all five example skills to canonical agentskills.io layout.** Affects `add-changelog-entry`, `bump-version`, `generate-readme`, `review-file`, `scaffold-skill`.
   - **Skill root** — only `SKILL.md` at the skill root.
@@ -160,7 +160,7 @@ Sync to canopy v0.19.0. Adds a new example skill demonstrating the `PARALLEL` bl
 
 ### Added
 
-- Add claude-canopy as a git submodule at `.claude/canopy` with setup scripts for Windows (ps1) and Linux/macOS (sh)
+- Add canopy as a git submodule at `.claude/canopy` with setup scripts for Windows (ps1) and Linux/macOS (sh)
 - Add `generate-readme` example skill — analyzes project structure and generates or updates README.md
 - Add `add-changelog-entry` example skill — reads git commits since last tag and prepends a Keep a Changelog entry
 - Add `review-file` example skill — performs structured code review grouped by severity with suggested fixes
@@ -187,9 +187,9 @@ Sync to canopy v0.19.0. Adds a new example skill demonstrating the `PARALLEL` bl
 - Submodule `.claude/canopy` updated to `d6bd2d7` (canopy v0.5.0)
 - README: Prerequisites broadened from VS Code + GitHub Copilot Chat to any Claude Code-compatible assistant (Claude Code CLI, VS Code extensions, etc.); usage section phrasing made tool-agnostic
 
-[0.5.1]: https://github.com/kostiantyn-matsebora/claude-canopy-examples/compare/v0.5.0...v0.5.1
-[0.5.0]: https://github.com/kostiantyn-matsebora/claude-canopy-examples/compare/v0.4.0...v0.5.0
-[0.4.0]: https://github.com/kostiantyn-matsebora/claude-canopy-examples/compare/v0.3.0...v0.4.0
-[0.3.0]: https://github.com/kostiantyn-matsebora/claude-canopy-examples/compare/v0.2.0...v0.3.0
-[0.2.0]: https://github.com/kostiantyn-matsebora/claude-canopy-examples/compare/v0.1.0...v0.2.0
-[0.1.0]: https://github.com/kostiantyn-matsebora/claude-canopy-examples/releases/tag/v0.1.0
+[0.5.1]: https://github.com/kostiantyn-matsebora/canopy-examples/compare/v0.5.0...v0.5.1
+[0.5.0]: https://github.com/kostiantyn-matsebora/canopy-examples/compare/v0.4.0...v0.5.0
+[0.4.0]: https://github.com/kostiantyn-matsebora/canopy-examples/compare/v0.3.0...v0.4.0
+[0.3.0]: https://github.com/kostiantyn-matsebora/canopy-examples/compare/v0.2.0...v0.3.0
+[0.2.0]: https://github.com/kostiantyn-matsebora/canopy-examples/compare/v0.1.0...v0.2.0
+[0.1.0]: https://github.com/kostiantyn-matsebora/canopy-examples/releases/tag/v0.1.0
